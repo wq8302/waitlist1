@@ -1,0 +1,5 @@
+{
+  "name": "QuickTable Waitlist Manager",
+  "description": "A streamlined restaurant waitlist application with customer self-check-in, a powerful back-office dashboard, and AI-powered wait time estimation.",
+  "requestFramePermissions": []
+}
